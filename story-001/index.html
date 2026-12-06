@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Story 001 — The Culture Is Built by the Unrecognized. An Intoxicated Magazine editorial.">
+  <title>Story 001 — The Unrecognized Project | Intoxicated Magazine</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #111;
+      color: #f1eee7;
+      font-family: Arial, sans-serif;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .top {
+      padding: 22px 6%;
+      border-bottom: 1px solid #393939;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .top span { color: #aaa; }
+
+    .hero {
+      min-height: 75vh;
+      padding: 70px 7%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background:
+        linear-gradient(0deg, rgba(0,0,0,.9), rgba(0,0,0,.1)),
+        url("../images/story-001/ghetto-life-community.jpg")
+        center/cover;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: #c6bda9;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 900px;
+      margin: 15px 0;
+      font-size: clamp(48px, 10vw, 110px);
+      line-height: .9;
+      text-transform: uppercase;
+      letter-spacing: -5px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      line-height: 1.7;
+      color: #ddd;
+    }
+
+    .intro {
+      padding: 75px 7%;
+      max-width: 950px;
+    }
+
+    .intro h2 {
+      font-size: clamp(30px, 6vw, 58px);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .intro p {
+      color: #bbb;
+      line-height: 1.8;
+    }
+
+    .profiles {
+      padding: 30px 7% 90px;
+    }
+
+    .profiles-heading {
+      border-top: 1px solid #444;
+      padding-top: 25px;
+      margin-bottom: 35px;
+    }
+
+    .profiles-heading h2 {
+      font-size: clamp(32px, 6vw, 58px);
+      text-transform: uppercase;
+      margin: 10px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      padding-bottom: 25px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-copy { padding: 20px; }
+
+    .number {
+      color: #b7a98d;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    .card h3 {
+      font-size: 27px;
+      text-transform: uppercase;
+      margin: 12px 0;
+    }
+
+    .card p {
+      color: #aaa;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .read {
+      display: inline-block;
+      margin-top: 12px;
+      border-bottom: 1px solid #c6bda9;
+      padding-bottom: 6px;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    .closing {
+      padding: 70px 7%;
+      background: #e9e5dc;
+      color: #111;
+    }
+
+    .closing h2 {
+      font-size: clamp(35px, 7vw, 75px);
+      text-transform: uppercase;
+      line-height: .95;
+    }
+
+    footer {
+      padding: 30px 7%;
+      color: #888;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    @media(max-width:650px) {
+      .grid { grid-template-columns: 1fr; }
+      .card img { height: 320px; }
+      h1 { letter-spacing: -3px; }
+      .hero { min-height: 65vh; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <a href="../index.html">← INTOXICATED MAGAZINE</a>
+    <span>STORY 001 / 2026</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">THE UNRECOGNIZED PROJECT / STORY 001</p>
+      <h1>The Culture Is Built By The Unrecognized.</h1>
+      <p>
+        Different journeys. Different disciplines.
+        One shared decision: to build something of their own.
+      </p>
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow">AN INTOXICATED MAGAZINE ORIGINAL</p>
+      <h2>They don't know your name. Yet.</h2>
+      <p>
+        The Unrecognized Project documents emerging South African
+        creatives, independent entrepreneurs and people building
+        their own platforms from their communities.
+      </p>
+      <p>
+        Founded by Intoxicated Lifestyle and presented through
+        Intoxicated Magazine, this first story brings together
+        independent fashion, music, performance, broadcasting,
+        food and grooming.
+      </p>
+    </section>
+
+    <section class="profiles">
+      <div class="profiles-heading">
+        <p class="eyebrow">THE PEOPLE / THE STORIES</p>
+        <h2>Meet The Unrecognized.</h2>
+        <p>Explore the individual profiles from Story 001.</p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <img src="../images/story-001/ghetto-life-thola.jpg" alt="Thola, founder of Ghetto Life">
+          <div class="card-copy">
+            <span class="number">FEATURE 001 / FASHION</span>
+            <h3>Ghetto Life</h3>
+            <p>Thola — Mokete Molapise. Independent streetwear from Orange Farm.</p>
+            <a class="read" href="profiles/ghetto-life.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../images/story-001/malume-rapiano-billboard.jpg" alt="Rapiano King 2 billboard">
+          <div class="card-copy">
+            <span class="number">FEATURE 002 / MUSIC</span>
+            <h3>Malume Sexture</h3>
+            <p>Sibusiso Elezia Mpofu. The creative thinking behind Rapiano.</p>
+            <a class="read" href="profiles/malume-sexture.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../images/story-001/soulful-p-portrait.jpg" alt="Soulful P portrait">
+          <div class="card-copy">
+            <span class="number">FEATURE 003 / PERFORMANCE</span>
+            <h3>Soulful P</h3>
+            <p>Promise M Mashaba. Moving between vocals and acting.</p>
+            <a class="read" href="profiles/soulful-p.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../images/story-001/thobiya-radio-studio.jpg" alt="Thobiya De MC in a radio studio">
+          <div class="card-copy">
+            <span class="number">FEATURE 004 / RADIO & BUSINESS</span>
+            <h3>Thobiya De MC</h3>
+            <p>Lebohang Mathobi. Artist, radio presenter and founder of Thobiya Achaar.</p>
+            <a class="read" href="profiles/thobiya-de-mc.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../images/story-001/xtreem-portrait.jpg" alt="Xtreem Makhayeni portrait">
+          <div class="card-copy">
+            <span class="number">FEATURE 005 / HIP-HOP</span>
+            <h3>Xtreem Makhayeni</h3>
+            <p>Sanele Masilela. An artist representing home through his music.</p>
+            <a class="read" href="profiles/xtreem-makhayeni.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../images/story-001/nestro-barber-shop.jpg" alt="Nestro barber shop">
+          <div class="card-copy">
+            <span class="number">FEATURE 006 / ENTREPRENEURSHIP</span>
+            <h3>Nestro</h3>
+            <p>Enerst. A Mozambican entrepreneur building through barbering.</p>
+            <a class="read" href="profiles/nestro.html">READ PROFILE ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">THE UNRECOGNIZED PROJECT</p>
+      <h2>The Work Deserves To Be Seen.</h2>
+      <p>
+        This is only the beginning. More names, more stories
+        and more independent voices deserve a place in the archive.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    INTOXICATED MAGAZINE · INDEPENDENT FASHION. CULTURE. CREATIVITY.
+    <p>© 2026 INTOXICATED MAGAZINE</p>
+  </footer>
+
+</body>
+</html>
