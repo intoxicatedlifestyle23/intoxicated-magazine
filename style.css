@@ -104,9 +104,8 @@ img {
 /* HERO */
 
 .hero {
-  padding: 22px 3%;
+    padding: 22px 3% 8px;
 }
-
 .hero-image {
     position: relative;
     height: auto;
