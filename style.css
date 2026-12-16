@@ -139,9 +139,9 @@ img {
   max-width: 650px;
   color: white;
 }
-.hero-overlay,
-.hero-content {
-    display: none;
+.hero-image .hero-overlay,
+.hero-image .hero-content {
+    display: none !important;
 }
 .eyebrow {
   font-family: 'DM Mono', monospace;
